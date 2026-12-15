@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` |
 | **Language** | java |
 | **Runtime** | 3 ms |
-| **Memory** | 92.9 MB |
-| **Synced** | 2026-12-15T12:03:31.360Z |
+| **Memory** | 93 MB |
+| **Synced** | 2026-12-15T19:53:37.495Z |
 
 ## Links
 

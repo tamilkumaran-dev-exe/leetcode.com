@@ -5,29 +5,31 @@ class Solution {
 
         List<int[]> result = new ArrayList<>();
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
+        for (int r = 0; r < m; r++) {
+            for (int c = 0; c < n; c++) {
 
-                if (land[i][j] == 0) continue;
+                if (land[r][c] == 0) continue;
 
+             
+                if (r > 0 && land[r - 1][c] == 1) continue;
+                if (c > 0 && land[r][c - 1] == 1) continue;
 
-                if (i > 0 && land[i - 1][j] == 1) continue;
-                if (j > 0 && land[i][j - 1] == 1) continue;
+                int bottom = r;
+                int right = c;
 
-                int r2 = i;
-                int c2 = j;
-
-      
-                while (r2 + 1 < m && land[r2 + 1][j] == 1) {
-                    r2++;
+                
+                while (bottom + 1 < m &&
+                       land[bottom + 1][c] == 1) {
+                    bottom++;
                 }
 
-
-                while (c2 + 1 < n && land[i][c2 + 1] == 1) {
-                    c2++;
+             
+                while (right + 1 < n &&
+                       land[r][right + 1] == 1) {
+                    right++;
                 }
 
-                result.add(new int[]{i, j, r2, c2});
+                result.add(new int[]{r, c, bottom, right});
             }
         }
 
